@@ -274,7 +274,7 @@ public class MarcStreamWriter implements MarcWriter {
 
     protected byte[] getEntry(final String tag, final int length, final int start) throws IOException {
         final String entryUse = tag + format4Use.format(length) + format5Use.format(start);
-        if (length > 99999) {
+        if (length > 9999) {
             hasOversizeLength = true;
         }
         if (start > 99999) {

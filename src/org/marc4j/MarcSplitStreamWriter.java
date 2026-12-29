@@ -68,6 +68,7 @@ public class MarcSplitStreamWriter extends MarcStreamWriter {
                 int previous = 0;
                 final ByteArrayOutputStream data = new ByteArrayOutputStream();
                 final ByteArrayOutputStream dir = new ByteArrayOutputStream();
+                hasOversizeLength = false;
 
                 // control fields
                 for (final ControlField cf : record.getControlFields()) {
